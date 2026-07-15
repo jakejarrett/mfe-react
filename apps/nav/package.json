@@ -1,0 +1,20 @@
+{
+  "name": "@mfe/nav",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rspack build --config rspack.config.mjs --mode production",
+    "dev": "rspack serve --config rspack.config.mjs --mode development",
+    "lint": "eslint src rspack.config.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@mfe/platform-contracts": "workspace:*",
+    "@mfe/platform-react": "workspace:*",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-error-boundary": "^6.0.0"
+  },
+  "nx": { "tags": ["type:remote", "scope:nav"] }
+}

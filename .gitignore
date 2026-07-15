@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.nx/
+@mf-types/
+.mf/
+.pnpm-store/
+*.tsbuildinfo
+.env.local
+.env.*.local
+.DS_Store
+pnpm-debug.log*

@@ -1,0 +1,57 @@
+{
+  "platformApiVersion": "1.0.0",
+  "remotes": [
+    {
+      "id": "nav",
+      "federationName": "nav_remote",
+      "manifestUrl": "http://localhost:4201/mf-manifest.json",
+      "version": "1.0.0-dev",
+      "enabled": true,
+      "requiredPlatformApi": 1,
+      "shadowDom": true,
+      "permissions": {
+        "publish": ["platform.zone.*"],
+        "subscribe": []
+      }
+    },
+    {
+      "id": "content",
+      "federationName": "content_remote",
+      "manifestUrl": "http://localhost:4202/mf-manifest.json",
+      "version": "1.0.0-dev",
+      "enabled": true,
+      "requiredPlatformApi": 1,
+      "shadowDom": false,
+      "permissions": {
+        "publish": ["platform.zone.*"],
+        "subscribe": []
+      }
+    },
+    {
+      "id": "sidebar",
+      "federationName": "sidebar_remote",
+      "manifestUrl": "http://localhost:4203/mf-manifest.json",
+      "version": "1.0.0-dev",
+      "enabled": true,
+      "requiredPlatformApi": 1,
+      "shadowDom": true,
+      "permissions": {
+        "publish": ["platform.zone.*"],
+        "subscribe": []
+      }
+    },
+    {
+      "id": "footer",
+      "federationName": "footer_remote",
+      "manifestUrl": "http://localhost:4204/mf-manifest.json",
+      "version": "1.0.0-dev",
+      "enabled": true,
+      "requiredPlatformApi": 1,
+      "shadowDom": false,
+      "permissions": {
+        "publish": ["platform.zone.*"],
+        "subscribe": []
+      }
+    }
+  ]
+}
